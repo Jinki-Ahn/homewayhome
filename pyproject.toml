@@ -1,0 +1,22 @@
+[project]
+name = "credit-lens"
+version = "0.1.0"
+description = "AI 기업 비재무평가 객관화 에이전트 — 연구용 MVP (P0)"
+requires-python = ">=3.11"
+dependencies = ["lxml>=5.0", "certifi"]
+
+[project.scripts]
+credit-lens = "credit_lens.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/credit_lens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

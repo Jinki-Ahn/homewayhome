@@ -1,0 +1,972 @@
+{
+  "run_id": "01365825_20261215_20261215-150038",
+  "generated_at": "2026-12-15T15:02:08",
+  "tool_version": "0.1.0",
+  "rubric_version": "nf-rubric-v0.1",
+  "rubric_status": "프로젝트 가설. 은행 공식 기준 아님. 수치 임계값은 전문가 검토 전까지 미확정.",
+  "model": "sonnet",
+  "corp": {
+    "corp_code": "01365825",
+    "corp_name": "피에스케이",
+    "stock_code": "319660"
+  },
+  "as_of": "2026-12-15",
+  "filing": {
+    "rcept_no": "20260323000017",
+    "report_nm": "사업보고서 (2025.12)",
+    "rcept_dt": "2026-03-23",
+    "period": "2025.12",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000017",
+    "prefix": ""
+  },
+  "interim": {
+    "rcept_no": "20261113000392",
+    "report_nm": "분기보고서 (2026.09)",
+    "rcept_dt": "2026-11-13",
+    "period": "2026.09",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+    "prefix": "Q"
+  },
+  "injection_hits": [],
+  "llm_usage": {
+    "live_calls": 6,
+    "cached_calls": 0,
+    "cost_usd_reported": 0.4131
+  },
+  "items": [
+    {
+      "item_id": "NF01",
+      "item_name": "사업 구조",
+      "verdict": "특별 위험 미발견",
+      "reasons": [
+        "확인 범위 내 특별한 위험 신호 없음 (안전 보장 아님)"
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS9-B2",
+            "section": "II. 사업의 내용 > 1. 사업의 개요"
+          },
+          "table_header": "",
+          "quote": "반도체장비(전공정 장비) 사업을 영위하고 있으며, 단일 사업부문으로 그 현황을 기재하였습니다.",
+          "fact": "회사는 반도체장비(전공정 장비) 사업을 단일 사업부문으로 기재했다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "단일 부문 구조이나 전공정 장비업체의 통상 구조. 부문 의존 자체는 확인되나 임계값 미확정이라 중립 표시, 위험 후보 여부는 심사역 판단.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 당 분기 상위 5개 고객별 매출액 및 비중 명세",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 및 당 분기 제품군별(Dry Strip, Wafer Edge Clean 등) 매출 명세",
+          "audience": "고객 요청"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF02",
+      "item_name": "거래 안정성",
+      "verdict": "특별 위험 미발견",
+      "reasons": [
+        "확인 범위 내 특별한 위험 신호 없음 (안전 보장 아님)"
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B13",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "",
+          "quote": "주요 국내 매출처는 S사, H사 등이고, 해외 매출처는 M사를 포함하여 약 10개사 이상이 있습니다.",
+          "fact": "주요 국내 매출처는 S사, H사 등이고 해외 매출처는 M사를 포함해 약 10개사 이상이라고 기재했다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "주요 매출처가 익명으로만 나오고 고객별 매출 비중이 없어 집중도를 판단할 수 없다. 비중 자료가 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B13",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "",
+          "quote": "판매방법 : 선주문후 납품 고객의 주문에 의한 주문 생산체제2 판매조건 : 개별 계약 조건",
+          "fact": "판매방법은 선주문 후 납품하는 주문 생산체제이고 판매조건은 개별 계약 조건이라고 기재했다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "건별 계약 구조로 보이며 장기공급계약은 확인되지 않는다. 장비업의 통상적 구조라 그 자체로 위험은 아니다. 반복 거래와 갱신 여부는 별도로 확인해야 한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B13",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "",
+          "quote": "고객과의 NDA(Non Disclosure Agreement) 준수 및 당사 영업 정책에 따라 세부 수주 현황은 기재를 생략합니다.",
+          "fact": "회사는 NDA 준수와 영업 정책을 이유로 세부 수주 현황을 기재하지 않았다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "수주잔고를 확인할 수 없다. 미공시는 위험이 아니라 중립이며 추가 자료 요청 대상이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B5",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "회사명 | 계약일자 | 계약상대방 | 계약 내용 | 비고",
+          "quote": "자기주식 매도- 금액: 375,000,000원- 주식수: 17,226주- 기업경영과 이익분배에 참여하여 근로의욕 고취 | 기 공시됨(2022.06.10)종료됨",
+          "fact": "2022년 우리사주조합 대상 자기주식 매도 계약(금액 375,000,000원)이 종료됨으로 표시되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "종료된 계약이지만 매출처나 공급계약과 무관한 자기주식 거래다. 금액도 분기 누적 매출 529,731백만원에 비해 경미해 거래 안정성에는 영향이 없다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "인용에 없는 숫자: 2022"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 당분기 상위 5개 고객별 매출액·매출 비중 명세 (S사, H사, M사 등 식별 포함)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 고객과의 장기공급계약·기본거래계약 목록(계약기간, 만료일, 갱신 여부, 해지 조항)과 최근 3년 내 종료·미갱신 사례",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개 분기말 기준 고객별 수주잔고 및 납기별 인도 일정 (NDA 범위 내 익명 처리 가능)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 매출처 관련 단일판매·공급계약 체결 공시 및 계약 해지·변경 공시 여부",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF03",
+      "item_name": "시장 경쟁력",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: Dry Strip 장비 세계시장 점유율이 2021년 42%, 2022년 38%, 2023년 40%, 2024년 40%, 2025년 39%로 제시되었다.",
+        "판정 근거: 2026년 09월 30일 기준 특허권은 등록 307건, 출원 330건, 합계 637건이다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B40",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "구분 | 2021 | 2022 | 2023 | 2024 | 2025",
+          "quote": "세계시장 점유율 | 42% | 38% | 40% | 40% | 39%",
+          "fact": "Dry Strip 장비 세계시장 점유율이 2021년 42%, 2022년 38%, 2023년 40%, 2024년 40%, 2025년 39%로 제시되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "출처는 Gartner(2026.03)로 외부 조사기관 수치다. 점유율 약 40%로 안정적이며 2025년은 소폭 하락(40%→39%)했다. 주력 틈새시장 기준이라는 점에 유의한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000017",
+          "rcept_no": "20260323000017",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-23",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S15-B39",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "구분 | 2020 | 2021 | 2022 | 2023 | 2024",
+          "quote": "세계시장 점유율 | 26 | 42 | 38 | 40 | 40",
+          "fact": "세계시장 점유율이 2020년 26, 2021년 42, 2022년 38, 2023년 40, 2024년 40으로 제시되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "Gartner(2025.04) 인용. 2020년 26에서 2021년 42로 급등한 뒤 38~42 범위에서 유지됐다. 최신 보고서와 2021~2024년 수치가 일치한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B33",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "구분 | 2023 | 2024 | 2025 | 2026F | 2027F | 2028F",
+          "quote": "시장규모 | 628 | 709 | 743 | 862 | 940 | 924",
+          "fact": "Dry Strip 세계 시장규모가 2023년 628, 2024년 709, 2025년 743, 2026F 862, 2027F 940, 2028F 924(단위: 백만 달러)로 제시되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "Gartner(2026.03) 자료다. 시장은 확대 추세지만 2028F에 감소가 예상된다. 직전 보고서의 2025F(754), 2026F(793), 2027F(819)보다 전망치가 상향되었다. 점유율 약 39%를 적용하면 시장 확대의 수혜 여지가 있다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B38",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "당사는 Dry Strip장비분야 세계시장에서 시장점유율을 확고히 하면서, 세계 시장 점유율을 더욱 확대하기 위해 지속적으로 노력하고 있습니다.",
+          "fact": "회사는 Dry Strip 장비 분야 세계시장에서 시장점유율을 확고히 하고 있으며 더욱 확대하려 노력한다고 밝혔다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "회사의 자평이다. 최근 점유율은 40%에서 39%로 소폭 하락해 확대 주장은 수치로 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B41",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "반도체 장비 산업은 다양한 학문과 기술 분야를 기반으로 하는 고도의 기술집약적 산업으로 기술적 진입장벽이 매우 높은 산업입니다.",
+          "fact": "회사는 반도체 장비 산업의 기술적 진입장벽이 매우 높다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "신규 진입 위협이 낮다는 업종 일반 서술이다. 회사 고유의 우위를 입증하는 자료가 아니고 독립 확인도 없다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B42",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "소자업체들은 기존에 품질이 검증된 장비와 기업을 선호하며, 이러한 기업들과 지속적인 공동기술개발을 진행하는 경향이 있습니다.",
+          "fact": "소자업체들은 품질이 검증된 기존 장비와 기업을 선호하고 지속적으로 공동기술개발을 진행하는 경향이 있다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "기존 공급업체에 유리한 구조라는 서술이다. 출처가 없고 회사의 고객 락인 정도는 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B43",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "첨단 신기술, 가격경쟁력 및 높은생산성(UPH Cost), 최단 납기, 신속하고 유연한 기술서비스 경쟁력을 바탕으로",
+          "fact": "회사는 첨단 신기술, 가격경쟁력, 높은 생산성, 최단 납기, 기술서비스 경쟁력을 바탕으로 한다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "경쟁우위 요소에 대한 자평이다. 경쟁사 비교나 독립 자료가 없어 긍정 근거로 삼기 어렵다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B46",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "구분 | 등록 | 출원 | 합계",
+          "quote": "특허권 | 307 | 330 | 637",
+          "fact": "2026년 09월 30일 기준 특허권은 등록 307건, 출원 330건, 합계 637건이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "2025년 말 합계 602건(S15-B45)보다 늘었다. 기술 경쟁력 유지·확대를 뒷받침하는 보조 근거이나 특허의 질과 핵심 제품 관련성은 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "Dry Strip 시장의 주요 경쟁사별 점유율과 최근 3개년 변동 자료",
+          "audience": "은행 확인"
+        },
+        {
+          "question": "Gartner 점유율 수치의 산출 기준(매출·출하 기준, 시장 범위)과 원자료 확인",
+          "audience": "은행 확인"
+        },
+        {
+          "question": "최근 3개년 주요 고객사별 매출 비중과 장비 공급(채택) 계약 현황",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "대체 기술 및 신규 경쟁사 진입 현황에 대한 회사 분석 자료(최근 3개년)",
+          "audience": "고객 요청"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF04",
+      "item_name": "기술·생산역량",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: 연구개발비용 계는 제8기 3분기 27,391백만원, 제7기 35,728백만원, 제6기 34,439백만원이다.",
+        "판정 근거: 화성 동탄 본사의 반도체 장비 생산실적은 제8기 3분기 253대, 제7기 187대, 제6기 191대이다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B14",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "과 목 | 제8기 3분기 | 제7기 | 제6기 | 비 고",
+          "quote": "연구개발비용 계 | 27,391 | 35,728 | 34,439 | -",
+          "fact": "연구개발비용 계는 제8기 3분기 27,391백만원, 제7기 35,728백만원, 제6기 34,439백만원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "연구개발비를 연 340억원대 이상 지속 집행 중이고 3분기 누적만 273억원이다. 매출 대비 비율은 5.2%로 낮아졌으나 이는 매출 증가 영향이 크다. 연결 기준 정부보조금 비중은 작다(332백만원).",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B10",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "",
+          "quote": "[Application SnC Team] --- Dry Strip, Dry Cleaning 공정 개발",
+          "fact": "Technology Development Center 아래 Application SnC Team이 Dry Strip, Dry Cleaning 공정 개발을 담당한다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "공정·하드웨어·SW·AI 분야로 나뉜 연구개발 조직이 있다. 조직 보유 사실이며 성과는 별도 확인이 필요하다. 전년 사업보고서의 Product Center/SE Center 체계에서 개편된 것으로 보인다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B15",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "사업부문 | 사업소 | 제8기 3분기 | 제7기 | 제6기",
+          "quote": "반도체 장비 | 화성 동탄 (본사) | 253 | 187 | 191",
+          "fact": "화성 동탄 본사의 반도체 장비 생산실적은 제8기 3분기 253대, 제7기 187대, 제6기 191대이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "3분기 누적 생산이 전년 연간 대수를 넘어섰고 생산 중단 정황은 없다. 같은 기간 순매출 529,731백만원, 영업이익 165,148백만원으로 생산 증가가 매출과 이익 증가로 이어졌다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B17",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "",
+          "quote": "생산 능력과 실제 생산 실적 간의 상관관계가 높지 않아 기재를 생략합니다",
+          "fact": "회사는 생산 능력과 실제 생산 실적 간 상관관계가 높지 않다는 이유로 가동률 기재를 생략했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "주문 생산 방식이라 가동률을 공시하지 않았다. 가동률 급락 여부를 확인할 수 없어 위험으로 보지 않고 추가 자료를 요청한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B21",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "구 분 | 토지 | 건물 | 기계장치 | 구축물 | 차량운반구 | 공구와기구 | 비품 | 기타유형자산 | 건설중인자산 | 합 계",
+          "quote": "취득및 자본적지출 | 436,272 | - | 308,300 | - | - | 315,481 | 492,592 | 26,684 | 12,965,983 | 14,545,312",
+          "fact": "취득 및 자본적지출 합계는 14,545,312천원이고 이 중 건설중인자산이 12,965,983천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "설비투자가 진행 중이며 건설중인자산 18,430,245천원이 건물로 대체되었다. 투자 규모는 매출 대비 크지 않다. 증설이 매출 기여로 이어지는지는 별도 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B46",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "구분 | 등록 | 출원 | 합계",
+          "quote": "특허권 | 307 | 330 | 637",
+          "fact": "2026년 09월 30일 기준 특허권은 등록 307건, 출원 330건, 합계 637건이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "전기말 등록 291건에서 16건 늘었다. 보유 건수만으로는 매출·원가 기여를 알 수 없다. 핵심 특허와 제품 연계, 만료 시점 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000017",
+          "rcept_no": "20260323000017",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-23",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S11-B30",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "",
+          "quote": "장기간 미대체 상태인 건설중인자산 1,628,192천원에 대하여 회수가능가액을 0으로 판단하여 손상차손을 인식하였습니다",
+          "fact": "장기간 미대체 상태인 건설중인자산 1,628,192천원에 대해 회수가능가액을 0으로 판단하여 손상차손을 인식했다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "약 16억원으로 유형자산 1,023억원, 매출 4,572억원에 비해 경미하다. 다만 투자가 사용되지 못한 사례라 대상 설비를 확인할 필요가 있다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B53",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "사업장 | 품질 | 환경 | 비즈니스연속성 | 정보보안 | 규범준수 | 안전보건 | 에너지경영 | 인공지능경영",
+          "quote": "본사 | ISO9001 | ISO14001 | ISO22301 | ISO27001 | ISO37301 | ISO45001 | ISO50001 | ISO42001",
+          "fact": "2026년 09월 30일 기준 본사에 ISO9001 등 ISO 인증 9종이 표기되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "공장·연구소도 같은 인증이 표기되어 있다. 인증 보유 사실이며 유효기간과 심사 결과는 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "인용에 없는 숫자: 9"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 당분기 월별·라인별 생산능력 대비 가동률과 생산 중단·감산 이력",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 핵심 특허(등록 307건 중 주력 제품 관련) 목록, 만료일, 제품별 매출 연계 자료",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "ISO 인증서별 유효기간과 최근 사후심사 결과, 주요 고객사 품질 인증(Qualification) 현황",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 특허의 등록 상태와 권리자 확인(KIPRIS)",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF05",
+      "item_name": "경영 안정성",
+      "verdict": "특별 위험 미발견",
+      "reasons": [
+        "확인 범위 내 특별한 위험 신호 없음 (안전 보장 아님)"
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B6",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성 명 | 관 계 | 주식의종류 | 소유주식수 및 지분율 | 비고 / 기 초 | 기 말 / 주식수 | 지분율 | 주식수 | 지분율",
+          "quote": "피에스케이홀딩스 | 최대주주 | 보통주 | 9,489,994 | 32.76 | 9,489,994 | 32.76 | -",
+          "fact": "2026년 9월 30일 기준 최대주주 피에스케이홀딩스의 기초·기말 보유주식은 9,489,994주, 지분율 32.76%로 동일하다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "최대주주 지분 변동 없음. 변화 없음은 긍정이 아닌 중립 처리.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS4-B7",
+            "section": "I. 회사의 개요 > 2. 회사의 연혁"
+          },
+          "table_header": "변동일자 | 주총종류 | 선임 | 임기만료또는 해임 / 신규 | 재선임",
+          "quote": "2026년 03월 30일 | 정기주총 | 사내이사 하형찬 | - | -",
+          "fact": "2026년 3월 30일 정기주총에서 사내이사 하형찬이 신규 선임되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "신규 선임이며 해임·임기만료 퇴임은 없다. 경영 공백·분쟁 근거는 없어 판단 보류.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B10",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성 명 | 관 계 | 주식의종류 | 소유주식수 및 지분율 | 비고 / 기 초 | 기 말 / 주식수 | 지분율 | 주식수 | 지분율",
+          "quote": "이종진 | 특수관계인 | 보통주 | 3,088 | 0.01 | 0 | 0.00 | 사임",
+          "fact": "특수관계인 이종진은 기초 3,088주(0.01%)에서 기말 0주로 비고란에 사임으로 표시되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "이종진은 2025년 3월 총회 전까지 사내이사였다. 사임 시점과 직책은 원문상 불명확하고, 지분도 극히 미미하다. 영향 근거가 없어 판단 보류.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B13",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성 명 | 관 계 | 주식의종류 | 소유주식수 및 지분율 | 비고 / 기 초 | 기 말 / 주식수 | 지분율 | 주식수 | 지분율",
+          "quote": "손진철 | 특수관계인 | 보통주 | 138 | 0.00 | 0 | 0.00 | 사임",
+          "fact": "특수관계인 손진철은 기초 138주에서 기말 0주로 비고란에 사임으로 표시되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "직책이 불명확하고 지분도 미미하다. 경영 공백과의 연결 근거가 없다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B8",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성 명 | 관 계 | 주식의종류 | 소유주식수 및 지분율 | 비고 / 기 초 | 기 말 / 주식수 | 지분율 | 주식수 | 지분율",
+          "quote": "하형찬 | 특수관계인 | 보통주 | 138 | 0.00 | 138 | 0.00 | 대표이사",
+          "fact": "하형찬이 2026년 9월 말 기준 비고란에 대표이사로 기재되어 있고, 이경일도 대표이사로 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "대표이사 2인 체제로 보인다. 각자·공동 대표 여부는 원문에 없어 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B32",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "변동일 | 대표이사(대표조합원) | 업무집행자(업무집행조합원) | 최대주주(최대출자자) / 성명 | 지분(%) | 성명 | 지분(%) | 성명 | 지분(%)",
+          "quote": "2026년 09월 02일 | 박경수 | -0.19 | - | - | 박경수 | -0.19",
+          "fact": "2026년 9월 2일자로 최대주주 법인의 대표이사 및 최대출자자인 박경수의 지분이 -0.19%p 변동한 것으로 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "29.86%로 소폭 감소했고 최대출자자 지위는 유지된다. 지배력 약화 근거로 보기 어렵다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323000017",
+          "rcept_no": "20260323000017",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-23",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S4-B9",
+            "section": "I. 회사의 개요 > 2. 회사의 연혁"
+          },
+          "table_header": "",
+          "quote": "피에스케이홀딩스(주) (화성소재, 상장)가 피에스케이홀딩스(주) (평택소재, 비상장)를 흡수합병함에 따라 최대주주가 피에스케이홀딩스(주) (평택소재, 비상장)에서 피에스케이홀딩스(주) (화성소재, 상장)으로 변경되었습니다.",
+          "fact": "상장 홀딩스가 비상장 홀딩스를 흡수합병하여 최대주주가 비상장 법인에서 상장 법인으로 변경되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "과거 합병에 따른 최대주주 명의 변경이다. 시점이 원문에 없고, 지배력 약화나 분쟁 근거도 없다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS46-B1",
+            "section": "X. 대주주 등과의 거래내용"
+          },
+          "table_header": "",
+          "quote": "가. 대주주 등에 대한 신용공여등 해당사항 없음 나. 대주주와의 자산양수도 등 해당사항 없음",
+          "fact": "대주주 등에 대한 신용공여와 대주주와의 자산양수도는 해당사항 없음으로 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "해당사항 없음은 중립이다. 영업거래는 주석 참조로 되어 있어 세부 내용은 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "이경일·하형찬 대표이사 체제(각자·공동 대표 여부, 업무 분장)와 대표이사 변경 경위 설명 자료",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 최대주주 및 특수관계인 사임자(이종진, 손진철 등)의 직책·사임일·후임 선임 내역",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 최대주주 및 계열사와의 특수관계자 거래 명세(거래 유형별 금액, 채권·채무 잔액, 지급보증 등 지원 내역)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "피에스케이홀딩스 합병 시점과 최근 지분 변동(박경수 -0.19%p) 사유에 관한 공시 확인",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF06",
+      "item_name": "외부 위험",
+      "verdict": "위험 신호",
+      "reasons": [
+        "공시 사실 중 위험 신호 확인 (임계값 미확정, 심사역 확인 필요)",
+        "판정 근거: 회사는 피고로 계류 중인 소송의 결과를 당분기말 현재 합리적으로 예측할 수 없고 추후 결과가 재무제표에 영향을 미칠 수 있다고 밝혔다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "01365825",
+          "run_id": "01365825_20261215_20261215-150038",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000392",
+          "rcept_no": "20261113000392",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS49-B4",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "당분기말 현재 당사는 피고로 계류 중인 소송에 대한 결과를 합리적으로 예측할 수 없습니다. 추후 특허침해소송의 결과가 당사의 재무제표에 영향을 미칠 수 있습니다.",
+          "fact": "회사는 피고로 계류 중인 소송의 결과를 당분기말 현재 합리적으로 예측할 수 없고 추후 결과가 재무제표에 영향을 미칠 수 있다고 밝혔다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "위험",
+          "interpretation": "램리서치 특허침해소송 진행 중. 결과·소송가액 미공시로 재무 영향은 미확인.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# 비밀값·로컬 전용: 절대 커밋하지 않는다
+.env
+.env.*
+!.env.example
+
+# 캐시·로그·감사 이력·검토 이력 (공개 저장소 제외)
+.cache/
+runs/_archive/
+runs/*/audit.jsonl
+runs/*/review_log.jsonl
+runs/*/report.md
+
+# 파이썬 빌드·가상환경
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,1427 @@
+{
+  "run_id": "00531014_20261215_20261215-150040",
+  "generated_at": "2026-12-15T15:02:21",
+  "tool_version": "0.1.0",
+  "rubric_version": "nf-rubric-v0.1",
+  "rubric_status": "프로젝트 가설. 은행 공식 기준 아님. 수치 임계값은 전문가 검토 전까지 미확정.",
+  "model": "sonnet",
+  "corp": {
+    "corp_code": "00531014",
+    "corp_name": "유진테크",
+    "stock_code": "084370"
+  },
+  "as_of": "2026-12-15",
+  "filing": {
+    "rcept_no": "20260319000837",
+    "report_nm": "사업보고서 (2025.12)",
+    "rcept_dt": "2026-03-19",
+    "period": "2025.12",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+    "prefix": ""
+  },
+  "interim": {
+    "rcept_no": "20261113001222",
+    "report_nm": "분기보고서 (2026.09)",
+    "rcept_dt": "2026-11-13",
+    "period": "2026.09",
+    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+    "prefix": "Q"
+  },
+  "injection_hits": [],
+  "llm_usage": {
+    "live_calls": 6,
+    "cached_calls": 0,
+    "cost_usd_reported": 0.5139
+  },
+  "items": [
+    {
+      "item_id": "NF01",
+      "item_name": "사업 구조",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: 반도체 전공정장비 계약잔액은 당분기 기초 95,645,534천원, 신규계약 376,134,813천원, 수익인식 266,860,284천원, 기말 204,920,063천원이다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS10-B4",
+            "section": "II. 사업의 내용 > 2. 주요 제품 및 서비스"
+          },
+          "table_header": "사업부문 | 매출유형 | 품목 | 구체적용도 | 주요상표등 | 제27기 3분기매출액(비율)",
+          "quote": "반도체장비 | 제품 | LPCVDPlasmaALD | 반도체 전공정 장비:웨이퍼 위에 특정 용도막(산화막, 절연막 등)을 증착하는 장비 | -BlueJay-Albatross-QXP | 266,939(80.98%)",
+          "fact": "반도체장비 사업부문(LPCVD·Plasma·ALD) 매출은 제27기 3분기 266,939백만원으로 비율이 80.98%이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "장비 부문 의존도가 약 81%로 높다. 장비회사의 통상 구조이나 단일 부문 의존 위험 후보로 표시한다. 임계값은 미확정이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S10-B4",
+            "section": "II. 사업의 내용 > 2. 주요 제품 및 서비스"
+          },
+          "table_header": "사업부문 | 매출유형 | 품목 | 구체적용도 | 주요상표등 | 제26기매출액(비율)",
+          "quote": "반도체장비 | 제품 | LPCVDPlasmaALD | 반도체 전공정 장비:웨이퍼 위에 특정 용도막(산화막, 절연막 등)을 증착하는 장비 | -BlueJay-Albatross-QXP | 283,728(81.0%)",
+          "fact": "반도체장비 사업부문 매출은 제26기 283,728백만원으로 비율이 81.0%이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "전기에도 비중이 약 81%로 비슷하다. 의존 구조가 유지되고 있다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS10-B5",
+            "section": "II. 사업의 내용 > 2. 주요 제품 및 서비스"
+          },
+          "table_header": "사업부문 | 매출유형 | 품목 | 구체적용도 | 주요상표등 | 제27기 3분기매출액(비율)",
+          "quote": "반도체용 산업가스반도체 소재 | 제품 | 전구체 | 반도체 전공정 중 박막증착에 사용되는 화학물질 | -SP | 11,836(3.59%)",
+          "fact": "반도체용 산업가스·반도체 소재 부문(전구체) 매출은 제27기 3분기 11,836백만원으로 비율이 3.59%이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "소재 부문 비중이 작아 장비 외 수익원 분산 효과는 제한적이다. 전기 4.2%에서 소폭 낮아졌다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS10-B6",
+            "section": "II. 사업의 내용 > 2. 주요 제품 및 서비스"
+          },
+          "table_header": "사업부문 | 매출유형 | 품목 | 구체적용도 | 주요상표등 | 제27기 3분기매출액(비율)",
+          "quote": "기타 | 기타 | 원부자재 | 원부자재외 | - | 50,843(15.42%)",
+          "fact": "기타(원부자재 외) 매출은 제27기 3분기 50,843백만원으로 비율이 15.42%이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "상품 및 기타 비중이 약 15%이다. 구체적 내용은 공시에서 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B7",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "사업부문 | 매출유형 | 품 목 | 제27기 3분기('26.1.1~9.30) | 제26기('25.1.1~12.31) | 제25기('24.1.1~12.31)",
+          "quote": "합계 | 266,939,285 | 283,728,300 | 293,998,150",
+          "fact": "반도체장비 매출 합계는 제27기 3분기 266,939,285천원, 제26기 283,728,300천원, 제25기 293,998,150천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "3분기 누계 금액이 이미 전년 연간의 94% 수준이다. 장비 매출이 전체 매출을 좌우하는 구조이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B14",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "사업부문 | 매출유형 | 품 목 | 제27기 3분기('26.1.1~9.30) | 제26기('25.1.1~12.31) | 제25기('24.1.1~12.31)",
+          "quote": "합계 | 수출 | 86,449,834 | 130,009,431 | 158,579,118",
+          "fact": "전체 수출 매출은 제27기 3분기 86,449,834천원, 제26기 130,009,431천원, 제25기 158,579,118천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "수출이 2년 연속 줄었고 내수 비중이 커졌다. 장비 수출 감소가 주된 원인이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B32",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "구 분 | 기초 | 신규계약 | 수익인식 | 기말",
+          "quote": "반도체 전공정장비 | 95,645,534 | 376,134,813 | 266,860,284 | 204,920,063",
+          "fact": "반도체 전공정장비 계약잔액은 당분기 기초 95,645,534천원, 신규계약 376,134,813천원, 수익인식 266,860,284천원, 기말 204,920,063천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "기말 수주잔액이 기초의 2배를 넘는다. 주력인 장비 부문의 단기 매출 가시성을 뒷받침한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF01",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS9-B1",
+            "section": "II. 사업의 내용 > 1. 사업의 개요"
+          },
+          "table_header": "",
+          "quote": "중장기적으로 거래선 다변화와 제품 라인업 확대를 지속적으로 추진할 예정입니다",
+          "fact": "회사는 중장기적으로 거래선 다변화와 제품 라인업 확대를 추진할 예정이라고 밝혔다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "계획 단계의 표현이다. 구체적 목표나 실적은 제시되지 않았다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 당분기 제품·품목별(BlueJay, Albatross, Harrier 등 장비 라인업별) 매출 명세와 비중",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 상위 5개 고객별 매출 및 비중(SK하이닉스·삼성전자 등 주요 고객 의존도)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "'상품 및 기타' 매출(최근 3개년)의 세부 구성과 수익성",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "사업부문별 영업이익 및 수익성(공시 부문정보 주석, 최근 3개년)",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF02",
+      "item_name": "거래 안정성",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: 당분기말 반도체 전공정장비 계약잔액 기말은 204,920,063천원이다(기초 95,645,534천원, 신규계약 376,134,813천원)."
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B32",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "구 분 | 기초 | 신규계약 | 수익인식 | 기말",
+          "quote": "반도체 전공정장비 | 95,645,534 | 376,134,813 | 266,860,284 | 204,920,063",
+          "fact": "당분기말 반도체 전공정장비 계약잔액 기말은 204,920,063천원이다(기초 95,645,534천원, 신규계약 376,134,813천원).",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "수주잔고가 전기말 95.6십억 대비 2배 이상 증가. 3분기 누적 매출 3,296억 대비 잔고 약 0.6배로 향후 매출 가시성 개선.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B14",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "사업부문 | 매출유형 | 품 목 | 제27기 3분기('26.1.1~9.30) | 제26기('25.1.1~12.31) | 제25기('24.1.1~12.31)",
+          "quote": "합계 | 수출 | 86,449,834 | 130,009,431 | 158,579,118",
+          "fact": "수출 매출은 제27기 3분기 86,449,834천원, 제26기 130,009,431천원, 제25기 158,579,118천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "수출 비중 감소(연간 기준 제25기→제26기 하락, 올해도 3분기 누적 기준 낮음). 내수 의존도 상승이나 고객별 집중도는 확인 불가.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B25",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "",
+          "quote": "당사 반도체장비의 판매 방법 및 조건은 고객과의 협상을 통해 확정됩니다.",
+          "fact": "반도체장비 판매 방법 및 조건은 고객과의 협상을 통해 확정된다고 기재되어 있다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "장기공급계약 없이 건별 협상 구조로 보임. 계약 지속성 근거는 아님.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B19",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "직 위 | 성 명 | 담당업무 | 약 력",
+          "quote": "부사장 | 심상현 | SKH 영업 본부",
+          "fact": "SKH 영업 본부를 담당하는 부사장이 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "삼성 영업 본부(QS12-B20)와 함께 특정 대형 고객사별 영업조직이 있어 고객 집중 가능성을 시사하나 매출 비중은 미공시.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS12-B36",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "구 분 | 기초 | 신규계약 | 수익인식 | 기말",
+          "quote": "반도체 전공정장비 | 84,406,992 | 309,317,594 | 298,079,051 | 95,645,534",
+          "fact": "제26기 반도체 전공정장비 계약잔액 기말은 95,645,534천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "전기말 잔고는 기초 84,406,992천원 대비 소폭 증가. 당분기 급증의 비교 기준.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "인용에 없는 숫자: 26"
+          ]
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S12-B35",
+            "section": "II. 사업의 내용 > 4. 매출 및 수주상황"
+          },
+          "table_header": "구 분 | 기초 | 신규계약 | 수익인식 | 기말",
+          "quote": "반도체 전공정장비 | 73,007,174 | 305,397,968 | 293,998,150 | 84,406,992",
+          "fact": "제25기 반도체 전공정장비 계약잔액은 기초 73,007,174천원에서 기말 84,406,992천원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "수주잔고가 3개 기간 연속 증가하는 추세 확인용.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "인용에 없는 숫자: 25"
+          ]
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF02",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B2",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "",
+          "quote": "6-1. 경영상의 주요계약 등\n[QS14-B1]",
+          "fact": "",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "필수값 누락: fact"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 당분기 상위 5개 고객별 매출액과 매출 비중(SK하이닉스·삼성전자 등 특정 고객 포함)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "수주잔고 204,920,063천원의 고객별·납기별 구성 및 인도 예정 시기, 취소·변경 조건",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 고객과의 장기공급계약·기본계약 보유 여부, 계약기간 및 갱신·종료 현황",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "신규계약 376,134,813천원의 주요 발주처 및 반복 발주 여부 확인(타 공시·보도 등)",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF03",
+      "item_name": "시장 경쟁력",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: 분기보고서 제출일 현재 특허권 393건(국내 126건, 해외 267건)을 보유하고 특허 260건이 출원 중이다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B15",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "유진테크의 BlueJayTM(Single Thermal LPCVD장비)와 AlbatrossTM(Plasma 장비)는 경쟁사 대비 뛰어난 기술 경쟁력을 갖추고 있습니다.",
+          "fact": "회사는 BlueJay와 Albatross가 경쟁사 대비 뛰어난 기술 경쟁력을 갖추고 있다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "출처·비교 수치 없는 자평. 독립 통계로 확인되지 않아 긍정 근거로 쓰지 않음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B15",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "전세계 반도체증착장비 시장에서 국내장비업체의 국산화율이 현저히 낮은 상황에서 세계 굴지의 반도체 소자업체의 검증을 받아 핵심장비로 사용되고 있습니다.",
+          "fact": "회사는 세계 굴지의 소자업체의 검증을 받아 자사 장비가 핵심장비로 사용되고 있다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "고객 검증 주장이나 고객명·적용 공정·비중이 없어 확인 불가. 국내업체 국산화율이 낮다는 점은 시장 진입 난이도를 시사한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B17",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "해당 소자업체의 자료 보안정책으로 인해 구체적인 장비 투입 대수(또는 투자/수주금액)를 파악하여 산정하기 어렵습니다.",
+          "fact": "회사는 소자업체의 자료 보안정책 때문에 장비 투입 대수나 투자·수주금액을 파악해 시장점유율을 산정하기 어렵다고 밝혔다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "점유율 수치가 공시되지 않음. 미공시는 위험이 아니라 중립. 점유율 근거는 별도로 확인해야 한다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B17",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "각 Project별 수주결과에 따라 시장 점유율의 변동이 계속적으로 발생하고",
+          "fact": "회사는 Project별 수주결과에 따라 시장 점유율 변동이 계속 발생한다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "수주 단위로 점유율이 변동하는 구조. 점유율 안정성은 확인되지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B4",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "사업부문 | 회사명 | 주요 제품 | 주요 고객",
+          "quote": "반도체 전공정 장비제조 | - SK하이닉스- 삼성전자- MICRON",
+          "fact": "반도체장비 부문의 주요 고객으로 SK하이닉스, 삼성전자, MICRON이 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "주요 고객은 글로벌 대형 소자업체. 고객별 매출 비중이 없어 경쟁우위 근거로는 한계가 있다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B13",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "반도체 소재는 정밀도 유지와 신뢰성 확보를 위해 지속적인 품질개선과 주기적인 시설투자가 필요하여 핵심기술의 축적이 어려우므로 시장진입 장벽이 높습니다.",
+          "fact": "회사는 반도체 소재 시장이 지속적 품질개선과 주기적 시설투자가 필요해 시장진입 장벽이 높다고 기술했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "소재 부문 신규 진입 위협은 낮을 수 있으나 일반 산업 설명이다. 회사 소재 부문의 지위는 확인되지 않는다. 소재 부문 매출은 11,836백만원으로 전체 대비 비중이 작다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B49",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "총 393건(국내 126건, 해외 267건)의 특허권을 취득하여 보유하고 있으며, 총 260건(국내 57건, 해외 203건)의 특허가 출원 중에 있습니다.",
+          "fact": "분기보고서 제출일 현재 특허권 393건(국내 126건, 해외 267건)을 보유하고 특허 260건이 출원 중이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "해외 특허 비중이 높아 기술 진입장벽 요소로 볼 수 있다. 직전 사업보고서의 보유 442건에서 393건으로 줄었다. 감소 사유(만료·포기 등)는 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF03",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S15-B50",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "총 442건(국내 145건, 해외 297건)의 특허권을 취득하여 보유하고 있으며, 총 229건(국내 46건, 해외 183건)의 특허가 출원 중에 있습니다.",
+          "fact": "사업보고서 제출일 현재 특허권 442건(국내 145건, 해외 297건)을 보유하고 특허 229건이 출원 중이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "비교 기준 시점의 수치. 2026.09에는 보유 특허가 감소하고 출원 중 특허는 증가했다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 증착장비(LPCVD·ALD·Plasma) 제품별·고객별 매출 및 수주 명세와 고객사 내 공급 비중(국내외 구분)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 경쟁사(해외 대형 증착장비업체 및 국내 경쟁사) 현황과 자사 제품의 성능·가격·납기 비교 자료",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "외부 시장조사기관의 반도체 증착장비(LPCVD·ALD) 및 DRAM 전구체 시장 규모와 유진테크의 점유율 통계",
+          "audience": "은행 확인"
+        },
+        {
+          "question": "최근 3개년 특허 보유·출원·만료·포기 내역과 핵심 제품 관련 특허 목록(2026.09 보유 특허 감소 사유 포함)",
+          "audience": "고객 요청"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF04",
+      "item_name": "기술·생산역량",
+      "verdict": "긍정 신호",
+      "reasons": [
+        "공시 사실 중 긍정 신호 확인",
+        "판정 근거: 반도체장비 생산실적은 제27기 3분기 90대, 제26기 93대, 제25기 73대이다.",
+        "판정 근거: 유형자산은 기초 93,307,768천원에서 취득 28,415,072천원 등을 반영해 기말 108,448,627천원이 되었다.",
+        "판정 근거: 전체 임직원 523명 중 216명(41.3%, 석박사 56명)이 연구개발인력이다."
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B13",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "사업부문 | 품 목 | 사업소 | 제27기 3분기(2026년 9월말) | 제26기(2025년) | 제25기(2024년)",
+          "quote": "반도체장비 | LPCVD 외 | 본사 | 240대/년 | 240대/년 | 240대/년",
+          "fact": "반도체장비(LPCVD 외) 본사 생산능력은 제27기 3분기, 제26기, 제25기 모두 240대/년이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "생산능력 3개 기간 동일. 증설·축소 없음. 변화 없음은 중립.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B22",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "사업부문 | 품 목 | 사업소 | 제27기 3분기('26.1.1~9.30) | 제26기('25.1.1~12.31) | 제25기('24.1.1~12.31)",
+          "quote": "반도체장비 | LPCVD 외 | 본사 | 90 | 93 | 73",
+          "fact": "반도체장비 생산실적은 제27기 3분기 90대, 제26기 93대, 제25기 73대이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "3분기 누적 90대로 전년 연간 93대에 근접해 생산량 증가 추세. 생산 중단 징후 없음. 연간 능력 240대 대비 낮으나 주문생산 특성상 단정하지 않음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B24",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "",
+          "quote": "이러한 사업의 특성상 실제가동시간을 측정하는 것이 불가능합니다.",
+          "fact": "회사는 주문생산 특성상 실제가동시간을 측정하는 것이 불가능하다고 기재했다.",
+          "claim_type": "기업주장",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "가동률 미공시. 위험이 아니라 정보 부재로 중립 처리. 가동률 급락 여부는 확인 불가.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS11-B55",
+            "section": "II. 사업의 내용 > 3. 원재료 및 생산설비"
+          },
+          "table_header": "계정과목 | 기초 | 취득 | 처분 | 감가상각비 | 대체 | 국고보조금상계 | 기타(환율차이) | 기말",
+          "quote": "합계 | 93,307,768 | 28,415,072 | (491,943) | (7,797,628) | (3,665,841) | - | (1,318,801) | 108,448,627",
+          "fact": "유형자산은 기초 93,307,768천원에서 취득 28,415,072천원 등을 반영해 기말 108,448,627천원이 되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "건설중인자산이 7,224백만원에서 20,976백만원으로 증가하는 등 설비투자 확대. 다만 가동 전 자산이라 매출·원가 기여는 확인되지 않아 보유·투자 사실로만 반영.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B2",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "",
+          "quote": "보고서 작성기준일 현재 본사 및 종속회사의 전체 임직원 523명 중 41.3%에 해당하는 216명(석박사 56명)의 연구개발인력을 보유하고 지속적인 투자를 진행하고 있습니다.",
+          "fact": "전체 임직원 523명 중 216명(41.3%, 석박사 56명)이 연구개발인력이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "R&D 인력 비중이 높고 전기 말 195명(S14-B2)에서 216명으로 증가. 기업부설연구소와 미국 R&D 조직 운영.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B21",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "과 목 | 제27기 3분기(2026년) | 제26기(2025년) | 제25기(2024년)",
+          "quote": "연구개발비용 계 (*) | 78,326 | 95,342 | 80,074",
+          "fact": "연구개발비용 계는 제27기 3분기 78,326백만원, 제26기 95,342백만원, 제25기 80,074백만원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "긍정",
+          "interpretation": "매출 대비 23.8%(27기 3분기)로 높은 수준 유지. 3분기 누적이 전년 연간의 약 82%로 투자 지속. 연구개발비 자체가 성과를 보증하지는 않음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS14-B40",
+            "section": "II. 사업의 내용 > 6. 주요계약 및 연구개발활동"
+          },
+          "table_header": "개발기간 | 연구과제명 | 연구결과 | 기 대 효 과",
+          "quote": "2021~2026.08 | TiN계열 핵심소재 및 ALD증착장비 개발 | 고객 평가진행중",
+          "fact": "TiN계열 핵심소재 및 ALD증착장비 개발(2021~2026.08)의 연구결과는 고객 평가진행중이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "전기 보고서의 '개발 중'에서 '고객 평가진행중'으로 진전. 아직 판매·매출 기여는 확인되지 않아 중립.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF04",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS15-B49",
+            "section": "II. 사업의 내용 > 7. 기타 참고사항"
+          },
+          "table_header": "",
+          "quote": "총 393건(국내 126건, 해외 267건)의 특허권을 취득하여 보유하고 있으며, 총 260건(국내 57건, 해외 203건)의 특허가 출원 중에 있습니다.",
+          "fact": "특허권 393건(국내 126건, 해외 267건)을 보유하고 특허 260건이 출원 중이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "보유 건수는 많으나 매출·원가 기여는 원문에 없음. 전기 말 보유 442건(S15-B50)에서 감소, 출원 229건에서 증가. 감소 사유는 확인 필요.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "최근 3개년 및 2026년 3분기 장비 모델별(BlueJay, Albatross 등) 매출 및 매출총이익 명세",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최근 3개년 핵심 특허별 만료일, 연계 제품 및 매출, 2025.12 이후 특허권 49건 감소 사유(만료·포기 등)",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "품질·환경·안전 등 보유 인증 목록(인증명, 발급기관, 유효기간) 및 고객사 공급업체 자격 현황",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "건설중인자산 20,976백만원의 내역, 완공 예정일 및 완공 후 생산능력 변화 계획",
+          "audience": "고객 요청"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF05",
+      "item_name": "경영 안정성",
+      "verdict": "특별 위험 미발견",
+      "reasons": [
+        "확인 범위 내 특별한 위험 신호 없음 (안전 보장 아님)"
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B21",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "보고서 제출일 현재 당사의 최대주주는 엄평용이며, 공시대상기간 중 최대주주의 변동 사항이 없습니다.",
+          "fact": "보고서 제출일 현재 최대주주는 엄평용이며 공시대상기간 중 최대주주 변동이 없다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "변동 없음은 긍정이 아닌 중립. 최대주주 지위 유지 확인.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS41-B14",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성 명 | 관 계 | 주식의종류 | 소유주식수 및 지분율 | 비고 / 기 초 | 기 말 / 주식수 | 지분율 | 주식수 | 지분율",
+          "quote": "계 | 보통주 | 8,282,488 | 36.14 | 8,262,180 | 36.05 | -",
+          "fact": "최대주주 및 특수관계인 보통주 합계는 기초 8,282,488주(36.14%)에서 기말 8,262,180주(36.05%)가 되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "지분율 변동 0.09%p로 미미. 최대주주 본인 지분은 34.58%로 동일해 지배력 약화 근거 없음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S4-B1",
+            "section": "I. 회사의 개요 > 2. 회사의 연혁"
+          },
+          "table_header": "",
+          "quote": "2022년 7월 1일부로 경영효율화 및 책임경영 강화를 위하여 단독 대표이사 체제에서 2인의 각자 대표이사 체제로 전환하였습니다.",
+          "fact": "회사는 2022년 7월 1일부로 단독 대표이사 체제에서 2인 각자 대표이사 체제로 전환했다고 기재했다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "경영진 체제 변경이나 경영 공백·분쟁 근거는 없음. 변경 사실만으로 위험 판단 불가.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S4-B8",
+            "section": "I. 회사의 개요 > 2. 회사의 연혁"
+          },
+          "table_header": "변동일자 | 주총종류 | 선임 | 임기만료또는 해임 / 신규 | 재선임",
+          "quote": "2025.03.28 | 정기주총 | 사내이사 안정수 | - | -",
+          "fact": "2025년 3월 28일 정기주총에서 사내이사 안정수가 신규 선임되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "정기주총을 통한 신규 선임으로 공백·분쟁 징후는 없음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S41-B19",
+            "section": "VII. 주주에 관한 사항"
+          },
+          "table_header": "성명 | 직위 | 학력 | 경력사항 | 겸임현황",
+          "quote": "엄평용 | 회장 | 광운대학교(응용전자공학) | (현)주식회사 유진테크 대표이사 / 회장 | 주식회사 이지티엠 이사회 의장Eugenus, Inc 이사회 의장",
+          "fact": "최대주주 엄평용은 유진테크 대표이사·회장이며 이지티엠과 Eugenus, Inc의 이사회 의장을 겸임한다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "계열사 이사회 의장 겸임으로 지배 구조는 대표 중심. 겸임에 따른 영향은 원문에 없음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S46-B7",
+            "section": "X. 대주주 등과의 거래내용"
+          },
+          "table_header": "법인명 | 관계 | 목적 | 채권자 | 채무내용 | 기간 | 거래내역 | 비고 / 기초 | 증가 | 감소 | 기말",
+          "quote": "Eugenus Inc | 계열회사 | 계약이행보증 | WH SILICON VALLEY III LP | 계약이행보증 (임대차계약) | 2024-02-01~2029-04-30 | 10,513 | - | (250) | 10,263 | -",
+          "fact": "Eugenus Inc 임대차계약 이행보증으로 기초 10,513백만원, 기말 10,263백만원의 지급보증이 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "계열사 지원 성격의 보증. 규모는 약 103억원이나 문서 내 자본 규모 비교 자료가 없어 위험으로 두지 않음. 이사회 의결 후 집행한다는 기재 있음.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S46-B13",
+            "section": "X. 대주주 등과의 거래내용"
+          },
+          "table_header": "법인명 | 관계 | 출자 및 출자지분 처분내역 등 | 비고 / 종류 | 거래내역 / 기초 | 증가 | 감소 | 기말",
+          "quote": "Eugenus Inc | 계열회사 | - | 98,607 | 12,370 | - | 110,977 | 추가출자",
+          "fact": "Eugenus Inc 출자 장부가는 기초 98,607백만원에서 12,370백만원 증가해 기말 110,977백만원이 되었다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "계열사 추가출자로 지원 규모가 상당하나, 지원이 경영 안정성 저하로 이어졌다는 근거는 없어 판단 보류.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF05",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S46-B17",
+            "section": "X. 대주주 등과의 거래내용"
+          },
+          "table_header": "법인명 | 관계 | 거래종류 | 거래기간 | 거래내용 | 금액",
+          "quote": "Eugenus Inc | 계열회사 | 매출/매입 | 25.1.1~12.31 | 장비 매출, 위탁연구 매입 등 | 41,990",
+          "fact": "2025.1.1~12.31 Eugenus Inc와 장비 매출, 위탁연구 매입 등 거래 금액은 41,990백만원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "계열사 거래 규모가 크나 매출·매입 합산 금액이고 문서 내 총매출 정보가 없어 비중 판단 불가.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "기각",
+          "verification_failures": [
+            "인용에 없는 숫자: 2025.1.1"
+          ]
+        }
+      ],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "Eugenus Inc 거래 41,990백만원의 매출·매입 구분 및 유진테크 전체 매출 대비 비중, 최근 3개년 추이",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "Eugenus Inc 최근 3개년 재무제표(자산·부채·손익)와 추가출자 및 지급보증 사유, 향후 지원 계획",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "최대주주 및 특수관계인 최근 지분 변동 사유와 보호예수·담보제공·질권 설정 여부 확인 자료",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "분기보고서 재무제표 주석 26. 특수관계자 거래내역의 2026년 9월 기준 계열사 거래·보증 현황",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    },
+    {
+      "item_id": "NF06",
+      "item_name": "외부 위험",
+      "verdict": "특별 위험 미발견",
+      "reasons": [
+        "확인 범위 내 특별한 위험 신호 없음 (안전 보장 아님)"
+      ],
+      "accepted": [
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS49-B2",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "당분기말 현재 당사가 피고로 제기된 소송사건은 4건(소송가액 총 12억원)입니다.",
+          "fact": "당분기말 현재 당사가 피고인 소송이 4건, 소송가액 총 12억원이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "소송가액 12억원은 같은 문서의 기타금융자산(유동) 약 2,823억원, 현금성자산 약 551억원 대비 경미하다. 다만 특허침해 사건이라 결과에 따라 사업 영향 가능성은 별도 확인이 필요하다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS49-B4",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "당분기말 현재 당사는 당사가 피고로 계류 중인 소송의 결과를 합리적으로 예측할 수 없습니다.",
+          "fact": "당사는 피고로 계류 중인 소송의 결과를 합리적으로 예측할 수 없다고 밝혔다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "진행 중이며 결과를 알 수 없다. 재무 영향은 미확인이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS49-B3",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "나머지 3건은 특허심판원 또는 특허법원에서 특허침해소송 대상 청구항에 대한 무효 판단이 내려져 현재까지 유지되고 있으며, 관련 사건은 상급심에 계류 중입니다.",
+          "fact": "무효심판 나머지 3건은 특허침해소송 대상 청구항에 대한 무효 판단이 유지되고 있으며 상급심에 계류 중이다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "유효성 확정 1건, 상급심 계류 3건이다. 직전 보고서 대비 심결 완료 3건에서 4건으로 늘었다. 최종 결과는 미확인이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS49-B5",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "회사는 종속기업인 Eugenus Inc에 임대차 계약 이행보증을 위하여 USD 7,152천의 이행보증을 제공하고 있습니다.",
+          "fact": "회사는 종속기업 Eugenus Inc에 임대차 계약 이행보증으로 USD 7,152천의 이행보증을 제공하고 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "종속기업 임차료 이행이 어려워지면 우발 부담이 생길 수 있다. 사업보고서 기준 약 102.6억원이며 현금성자산 대비 크지 않다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS50-B1",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 3. 제재 등과 관련된 사항"
+          },
+          "table_header": "",
+          "quote": "가. 제재현황 ※ 해당사항 없습니다.",
+          "fact": "당분기 보고서의 제재 현황은 해당사항 없다고 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "제재 사건이 없다는 사실이며 긍정 근거로 보지 않는다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS51-B1",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 4. 작성기준일 이후 발생한 주요사항 등 기타사항"
+          },
+          "table_header": "",
+          "quote": "가. 작성기준일 이후 발생한 주요사항 ※ 해당사항 없습니다.",
+          "fact": "작성기준일 이후 발생한 주요사항은 해당사항 없다고 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "보고기간 후 사건이 없다는 기재이며 중립이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001222",
+          "rcept_no": "20261113001222",
+          "doc_title": "분기보고서 (2026.09)",
+          "disclosed_at": "2026-11-13",
+          "period": "2026.09",
+          "location": {
+            "block_id": "QS13-B3",
+            "section": "II. 사업의 내용 > 5. 위험관리 및 파생거래"
+          },
+          "table_header": "",
+          "quote": "당사의 기능통화인 원화 외의 통화로 표시되는 매출채권 및 매입채무와 관련하여 환위험에 노출되어 있습니다.",
+          "fact": "당사는 원화 외 통화 표시 매출채권 및 매입채무와 관련해 환위험에 노출되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "USD 10% 변동 시 손익 영향은 당분기말 약 78억원으로 전기말 약 70억원보다 커졌다. 수출 업종의 통상적 노출이며 규모는 현금성자산 대비 관리 가능한 수준이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        },
+        {
+          "corp_code": "00531014",
+          "run_id": "00531014_20261215_20261215-150040",
+          "item_id": "NF06",
+          "as_of": "2026-12-15",
+          "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260319000837",
+          "rcept_no": "20260319000837",
+          "doc_title": "사업보고서 (2025.12)",
+          "disclosed_at": "2026-03-19",
+          "period": "2025.12",
+          "location": {
+            "block_id": "S49-B4",
+            "section": "XI. 그 밖에 투자자 보호를 위하여 필요한 사항 > 2. 우발부채 등에 관한 사항"
+          },
+          "table_header": "",
+          "quote": "추후 특허침해소송의 결과가 당사의 재무제표에 영향을 미칠 수 있습니다.",
+          "fact": "추후 특허침해소송의 결과가 당사의 재무제표에 영향을 미칠 수 있다고 기재되어 있다.",
+          "claim_type": "사실",
+          "independently_confirmed": false,
+          "signal": "중립",
+          "interpretation": "원고는 가부시키가이샤 코쿠사이 엘렉트릭 외 1명이고 사건은 특허권침해금지 등 청구다. 금지 청구가 포함되어 있어 영업상 영향 가능성이 있으나 영향은 미확인이다.",
+          "rubric_version": "nf-rubric-v0.1",
+          "verification": "통과",
+          "verification_failures": []
+        }
+      ],
+      "rejected": [],
+      "conflicts": [],
+      "missing": [
+        {
+          "question": "특허침해금지 소송의 청구 취지와 패소 시 영향을 받는 제품·매출 비중, 현재 소송 진행 단계",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "특허무효심판 대법원·특허법원 계류 사건의 선고 예정 시기 및 법률대리인 의견서",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "주요 원재료·부품의 공급처별 의존도와 최근 3개년 공급 차질 이력 명세",
+          "audience": "고객 요청"
+        },
+        {
+          "question": "반도체 장비 업황(주요 고객사 설비투자 동향) 관련 외부 시장 조사 자료",
+          "audience": "은행 확인"
+        }
+      ],
+      "scope_limits": [],
+      "suspicious": [],
+      "error": ""
+    }
+  ]
+}
